@@ -14,15 +14,21 @@ d2df() (
   # Add or remove folders here. Format: "name:mode"
   FOLDERS=(
     .face:disable
+    Alarms:disable
+    Audiobooks:disable
     DCIM:destroy
     Download:destroy
-    Pictures:destroy
     Movies:destroy
     Music:destroy
+    Notifications:disable
+    Pictures:destroy
     Playlists:disable
+    Podcasts:disable
+    Recordings:destroy
     Ringtones:disable
     Sounds:disable
   )
+  
 
   status() {  # $1=name $2=mode
     if   [ -d "$SD/$1" ]; then echo "${G}Alive"
